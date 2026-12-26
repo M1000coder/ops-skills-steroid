@@ -1,0 +1,11 @@
+{
+  "name": "ops-skills-steroid",
+  "version": "1.0.0",
+  "description": "Run your week without chaos: ten skills for meetings, inboxes, SOPs, planning and admin automation.",
+  "author": {
+    "name": "M1000coder"
+  },
+  "skills": "./skills/",
+  "agents": "./.claude/agents/",
+  "commands": "./.claude/commands/"
+}
